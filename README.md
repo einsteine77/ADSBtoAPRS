@@ -182,3 +182,7 @@ Most knobs are at the top of `adsb2aprs.py`. If you want different center coordi
 
 Happy flying, Jer. ✈️
 
+
+---
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/jmedinacs)
